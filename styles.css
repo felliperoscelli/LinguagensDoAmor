@@ -1,0 +1,313 @@
+/* Reset e estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    min-height: 100vh;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Navegação entre páginas */
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Tipografia */
+h1 {
+    color: #4a5568;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+h2 {
+    color: #2d3748;
+    margin: 20px 0 15px 0;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+h3 {
+    color: #4a5568;
+    margin: 20px 0 10px 0;
+    font-size: 1.2rem;
+    border-left: 4px solid #667eea;
+    padding-left: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    color: #555;
+    text-align: justify;
+}
+
+ul {
+    margin: 10px 0 20px 20px;
+}
+
+li {
+    margin-bottom: 8px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Layout */
+.text-center {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.content {
+    padding: 20px 0;
+}
+
+/* Botões */
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 10px;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.choice-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.choice-button {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px 20px;
+    margin: 8px 0;
+    border: 2px solid #667eea;
+    background-color: white;
+    color: #667eea;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.choice-button:hover {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.choice-button:active {
+    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    border-color: #48bb78;
+    transform: translateY(0);
+}
+
+.btn-back {
+    background-color: #a0aec0;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    background-color: #718096;
+    transform: translateY(-1px);
+}
+
+/* Contador de perguntas */
+#question-counter {
+    text-align: center;
+    font-weight: bold;
+    color: #667eea;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+#question-text {
+    text-align: center;
+    color: #4a5568;
+    margin-bottom: 25px;
+    font-size: 1.3rem;
+}
+
+/* Gráfico de resultados */
+#chart-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.chart-bar {
+    margin-bottom: 20px;
+}
+
+.chart-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #4a5568;
+}
+
+.chart-progress {
+    width: 100%;
+    height: 30px;
+    background-color: #e2e8f0;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.chart-fill {
+    height: 100%;
+    border-radius: 15px;
+    transition: width 1s ease;
+    position: relative;
+}
+
+.chart-fill.palavras {
+    background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+}
+
+.chart-fill.tempo {
+    background: linear-gradient(45deg, #4ecdc4, #44a08d);
+}
+
+.chart-fill.presentes {
+    background: linear-gradient(45deg, #ffe66d, #ff6b35);
+}
+
+.chart-fill.servico {
+    background: linear-gradient(45deg, #a8e6cf, #7fcdcd);
+}
+
+.chart-fill.toque {
+    background: linear-gradient(45deg, #c7ceea, #a8a8e6);
+}
+
+/* Linguagem predominante */
+#dominant-language {
+    text-align: center;
+    color: #2d3748;
+    margin-bottom: 25px;
+    padding: 20px;
+    background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+    border-radius: 15px;
+    border-left: 5px solid #667eea;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+        margin: 0;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .text-center {
+        padding: 40px 10px;
+    }
+    
+    .choice-button {
+        max-width: 100%;
+        padding: 12px 15px;
+        font-size: 0.95rem;
+    }
+    
+    .btn-primary {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+    
+    #question-text {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .choice-button {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+    
+    .btn-primary {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    
+    #chart-container {
+        padding: 15px;
+    }
+}
+
+/* Animações */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page.active {
+    animation: fadeIn 0.5s ease;
+}
+

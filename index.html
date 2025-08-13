@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste das Linguagens do Amor - Descubra sua Linguagem do Amor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Página Inicial -->
+        <div id="home-page" class="page active">
+            <div class="text-center">
+                <h1>Teste das Linguagens do Amor</h1>
+                <p>Descubra como você expressa e recebe amor através das 5 linguagens do amor</p>
+                <button onclick="showPage('linguagens-do-amor')" class="btn-primary">Começar</button>
+            </div>
+        </div>
+
+        <!-- Página Linguagens do Amor -->
+        <div id="linguagens-do-amor" class="page">
+            <h1>Linguagens do Amor</h1>
+            <div class="content">
+                <p>As Linguagens do Amor são uma ferramenta poderosa para entender como as pessoas expressam e recebem amor. Identificar e compreender melhor essas linguagens facilita a comunicação e a construção de relacionamentos mais saudáveis.</p>
+                <button onclick="showPage('teste-linguagens-do-amor')" class="btn-primary">Iniciar Teste das Linguagens do Amor</button>
+                <h3>Conheça as Linguagens do Amor:</h3>
+                <div class="choice-container">
+                    <button onclick="showPage('linguagem-palavras')" class="choice-button">Palavras de Afirmação</button>
+                    <button onclick="showPage('linguagem-tempo')" class="choice-button">Tempo de Qualidade</button>
+                    <button onclick="showPage('linguagem-presentes')" class="choice-button">Receber Presentes</button>
+                    <button onclick="showPage('linguagem-servico')" class="choice-button">Atos de Serviço</button>
+                    <button onclick="showPage('linguagem-toque')" class="choice-button">Toque Físico</button>
+                </div>
+            </div>
+            <button onclick="showPage('home-page')" class="btn-back">Voltar</button>
+        </div>
+
+        <!-- Página do Teste -->
+        <div id="teste-linguagens-do-amor" class="page">
+            <div id="test-content">
+                <h1>Teste das Linguagens do Amor</h1>
+                <p id="question-counter">Pergunta 1 de 30</p>
+                <h2 id="question-text">Escolha a alternativa que mais se aplica a você</h2>
+                <div id="question-container" class="choice-container">
+                    <!-- Perguntas serão inseridas aqui pelo JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Página de Resultados -->
+            <div id="results-content" style="display: none;">
+                <h1>Resultados</h1>
+                <h2 id="dominant-language">Sua Linguagem do Amor Principal: </h2>
+                <div id="chart-container">
+                    <!-- Gráfico será inserido aqui -->
+                </div>
+                <div class="content">
+                    <h3>Conheça todas as Linguagens do Amor:</h3>
+                    <div class="choice-container">
+                        <button onclick="showPage('linguagem-palavras')">Palavras de Afirmação</button>
+                        <button onclick="showPage('linguagem-tempo')">Tempo de Qualidade</button>
+                        <button onclick="showPage('linguagem-presentes')">Receber Presentes</button>
+                        <button onclick="showPage('linguagem-servico')">Atos de Serviço</button>
+                        <button onclick="showPage('linguagem-toque')">Toque Físico</button>
+                    </div>
+                </div>
+            </div>
+            <button onclick="showPage('linguagens-do-amor')" class="btn-back">Voltar</button>
+        </div>
+
+        <!-- Página Palavras de Afirmação -->
+        <div id="linguagem-palavras" class="page">
+            <h1>Palavras de Afirmação</h1>
+            <div class="content">
+                <p>Pessoas cuja principal linguagem do amor são as palavras de afirmação se sentem mais amadas quando ouvem palavras de encorajamento, elogios sinceros e agradecimentos. Elas valorizam muito o poder das palavras e acreditam que elas têm a capacidade de inspirar, motivar e confortar.</p>
+                
+                <h3>Comportamentos com quem amam:</h3>
+                <ul>
+                    <li>Frequentemente expressam elogios e palavras de encorajamento.</li>
+                    <li>Gostam de enviar mensagens de texto ou bilhetes carinhosos.</li>
+                    <li>Apreciam expressar gratidão verbalmente.</li>
+                </ul>
+
+                <h3>Comportamentos com quem não têm intimidade:</h3>
+                <ul>
+                    <li>Podem ser reservadas em suas expressões verbais.</li>
+                    <li>Mantêm as conversas formais e superficiais.</li>
+                    <li>Evitam dar elogios sem conhecer bem a pessoa.</li>
+                </ul>
+
+                <h3>Sugestões práticas:</h3>
+                <ul>
+                    <li>Elogie sinceramente as conquistas e características positivas do seu parceiro.</li>
+                    <li>Escreva bilhetes ou cartas de amor expressando seus sentimentos.</li>
+                    <li>Use palavras de encorajamento durante momentos difíceis.</li>
+                    <li>Expresse gratidão pelas pequenas e grandes coisas que seu parceiro faz.</li>
+                </ul>
+            </div>
+            <button onclick="showPage('linguagens-do-amor')" class="btn-back">Voltar</button>
+        </div>
+
+        <!-- Página Tempo de Qualidade -->
+        <div id="linguagem-tempo" class="page">
+            <h1>Tempo de Qualidade</h1>
+            <div class="content">
+                <p>Pessoas cuja principal linguagem do amor é o tempo de qualidade se sentem mais amadas quando recebem atenção total e focada de seus entes queridos. Para elas, estar presente fisicamente não é suficiente; é necessário estar presente emocionalmente e mentalmente também.</p>
+                
+                <h3>Comportamentos com quem amam:</h3>
+                <ul>
+                    <li>Priorizam momentos a sós com pessoas especiais.</li>
+                    <li>Planejam atividades que permitam conversas profundas.</li>
+                    <li>Valorizam experiências compartilhadas mais do que presentes materiais.</li>
+                </ul>
+
+                <h3>Comportamentos com quem não têm intimidade:</h3>
+                <ul>
+                    <li>Podem parecer distantes ou desinteressadas.</li>
+                    <li>Limitam o tempo gasto com pessoas que não são próximas.</li>
+                    <li>Preferem interações superficiais e breves.</li>
+                </ul>
+
+                <h3>Sugestões práticas:</h3>
+                <ul>
+                    <li>Dedique tempo exclusivo para conversas sem distrações.</li>
+                    <li>Planeje atividades que vocês possam fazer juntos.</li>
+                    <li>Desligue dispositivos eletrônicos durante momentos especiais.</li>
+                    <li>Faça contato visual e demonstre interesse genuíno nas conversas.</li>
+                </ul>
+            </div>
+            <button onclick="showPage('linguagens-do-amor')" class="btn-back">Voltar</button>
+        </div>
+
+        <!-- Página Receber Presentes -->
+        <div id="linguagem-presentes" class="page">
+            <h1>Receber Presentes</h1>
+            <div class="content">
+                <p>Pessoas cuja principal linguagem do amor é receber presentes se sentem mais amadas quando recebem símbolos tangíveis de amor. Para elas, presentes são símbolos visuais de amor e representam que alguém pensou nelas e se importa o suficiente para demonstrar isso de forma concreta.</p>
+                
+                <h3>Comportamentos com quem amam:</h3>
+                <ul>
+                    <li>Frequentemente dão presentes para demonstrar amor.</li>
+                    <li>Lembram-se de datas especiais e comemorações.</li>
+                    <li>Valorizam o pensamento por trás do presente mais do que o valor monetário.</li>
+                </ul>
+
+                <h3>Comportamentos com quem não têm intimidade:</h3>
+                <ul>
+                    <li>Raramente oferecem presentes para pessoas distantes.</li>
+                    <li>Podem parecer materialistas para quem não entende sua linguagem.</li>
+                    <li>Guardam presentes especiais como lembranças importantes.</li>
+                </ul>
+
+                <h3>Sugestões práticas:</h3>
+                <ul>
+                    <li>Lembre-se de aniversários, datas especiais e marcos importantes.</li>
+                    <li>Dê presentes que mostrem que você conhece os gostos da pessoa.</li>
+                    <li>Não precisa ser caro - o pensamento é o que importa.</li>
+                    <li>Presentes feitos à mão podem ser especialmente significativos.</li>
+                </ul>
+            </div>
+            <button onclick="showPage('linguagens-do-amor')" class="btn-back">Voltar</button>
+        </div>
+
+        <!-- Página Atos de Serviço -->
+        <div id="linguagem-servico" class="page">
+            <h1>Atos de Serviço</h1>
+            <div class="content">
+                <p>Pessoas cuja principal linguagem do amor são os atos de serviço se sentem mais amadas quando alguém faz algo prático para ajudá-las. Para elas, ações falam mais alto que palavras, e pequenos gestos de ajuda demonstram amor de forma concreta e significativa.</p>
+                
+                <h3>Comportamentos com quem amam:</h3>
+                <ul>
+                    <li>Frequentemente oferecem ajuda prática sem serem solicitadas.</li>
+                    <li>Prestam atenção às necessidades dos outros e agem para supri-las.</li>
+                    <li>Demonstram amor através de ações úteis e práticas.</li>
+                </ul>
+
+                <h3>Comportamentos com quem não têm intimidade:</h3>
+                <ul>
+                    <li>Podem ser vistas como pessoas prestativas, mas mantêm limites.</li>
+                    <li>Oferecem ajuda básica, mas não se envolvem profundamente.</li>
+                    <li>Esperam reciprocidade em relacionamentos casuais.</li>
+                </ul>
+
+                <h3>Sugestões práticas:</h3>
+                <ul>
+                    <li>Ajude com tarefas domésticas sem ser solicitado.</li>
+                    <li>Ofereça-se para fazer algo que você sabe que a pessoa não gosta.</li>
+                    <li>Antecipe necessidades e aja proativamente.</li>
+                    <li>Seja consistente em suas ações de ajuda.</li>
+                </ul>
+            </div>
+            <button onclick="showPage('linguagens-do-amor')" class="btn-back">Voltar</button>
+        </div>
+
+        <!-- Página Toque Físico -->
+        <div id="linguagem-toque" class="page">
+            <h1>Toque Físico</h1>
+            <div class="content">
+                <p>Pessoas cuja principal linguagem do amor é o toque físico se sentem mais amadas através do contato físico apropriado. Para elas, abraços, carícias, beijos e outras formas de toque físico comunicam amor de forma poderosa e direta.</p>
+                
+                <h3>Comportamentos com quem amam:</h3>
+                <ul>
+                    <li>Frequentemente iniciam contato físico apropriado.</li>
+                    <li>Gostam de abraços, carícias e proximidade física.</li>
+                    <li>Usam o toque para confortar e demonstrar afeto.</li>
+                </ul>
+
+                <h3>Comportamentos com quem não têm intimidade:</h3>
+                <ul>
+                    <li>Mantêm distância física apropriada.</li>
+                    <li>Podem parecer reservadas ou distantes fisicamente.</li>
+                    <li>Respeitam limites pessoais e espaço dos outros.</li>
+                </ul>
+
+                <h3>Sugestões práticas:</h3>
+                <ul>
+                    <li>Ofereça abraços calorosos e apropriados.</li>
+                    <li>Segure as mãos durante conversas importantes.</li>
+                    <li>Use o toque para confortar durante momentos difíceis.</li>
+                    <li>Respeite sempre os limites e o consentimento da pessoa.</li>
+                </ul>
+            </div>
+            <button onclick="showPage('linguagens-do-amor')" class="btn-back">Voltar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
